@@ -13,7 +13,6 @@ repositories {
 
     maven { url = "https://maven.createmod.net" } // Create, Ponder, Flywheel
     maven { url = "https://maven.ithundxr.dev/snapshots" } // Registrate
-    maven { url = "https://jitpack.io" } // CreateBetterFPS
     maven {
         name = "Modrinth"
         url = "https://api.modrinth.com/maven"
@@ -114,7 +113,6 @@ dependencies {
 
     compileOnly("maven.modrinth:createbetterfps:1.1.4")
     runtimeOnly("maven.modrinth:createbetterfps:1.1.4")
-
 
     compileOnly("maven.modrinth:sodium:mc${minecraft_version}-${sodium_version}-neoforge")
     runtimeOnly("maven.modrinth:sodium:mc${minecraft_version}-${sodium_version}-neoforge")
